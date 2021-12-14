@@ -1,4 +1,4 @@
-Creating a rout.
+**Using the rout System.**
 
 Routing in ComponentJS has been done clientside this makes rendering smooth and fast.
 Every rout is a object this object needs to contain the following.

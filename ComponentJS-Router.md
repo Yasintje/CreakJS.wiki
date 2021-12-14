@@ -52,7 +52,7 @@ let homeroute = {
 }
 ```
 
-These get triggerd when a route is loaded or unloaded (before the content and before the content changes);
+These get triggerd when a route is loaded or unloaded (before the content changes);
 
 
 **Registring a rout**

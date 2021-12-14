@@ -61,7 +61,7 @@ To register a route just add a routing object to the route variable.
 
 Exemple:
 
-```
+```js
 let router = new Router("#App", [
     homeroute,
 ]);

@@ -17,7 +17,7 @@ let homeroute = {
 
 The path will be the key that will allow the router to access the route object. Everytime the route gets called this object will be gotten and renders in the #App div. The content that will be renderd needs to be in the template string this string needs to contain default HTML or custom components.
 
-Exemple:
+Example:
 ```js
 let homeroute = {
     path: "/",
@@ -57,6 +57,7 @@ These get triggerd when a route is loaded or unloaded (before the content change
 **Route params**
 
 A route can contain params that can be accessed using the onload function.
+Example:
 ```js
 let aboutroute = {
     path: "/about/:id",
@@ -89,7 +90,7 @@ All data can be stored in the state object and be accessed later for usage.
 
 To register a route just add a routing object to the route variable.
 
-Exemple:
+Example:
 
 ```js
 let router = new Router("#App", [

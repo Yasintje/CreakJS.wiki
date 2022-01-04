@@ -57,6 +57,7 @@ These get triggerd when a route is loaded or unloaded (before the content change
 **Route params**
 
 A route can contain params that can be accessed using the onload function.
+
 Example:
 ```js
 let aboutroute = {

@@ -77,7 +77,7 @@ let aboutroute = {
     template: `
         <nav class="nav">
             <a href="/" data-link>Home</a>
-            <a href="/about/${Math.floor(Math.random() * 10)}" data-link>About</a>
+            <a href="/about/[Math.floor(Math.random() * 10)]" data-link>About</a>
         </nav>
         <cjs-todo id="{{ state.id }}"></cjs-todo>
     `

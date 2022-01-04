@@ -89,7 +89,7 @@ All data can be stored in the state object and be accessed later for usage.
 
 **Registring a route**
 
-To register a route just add a routing object to the route variable.
+To register a route just add a routing object to the router object.
 
 Example:
 

@@ -54,8 +54,38 @@ let homeroute = {
 
 These get triggerd when a route is loaded or unloaded (before the content changes);
 
+**Route params**
 
-**Registring a rout**
+A route can contain params that can be accessed using the onload function.
+```js
+let aboutroute = {
+    path: "/about/:id",
+    title: "about",
+
+    state: {},
+
+    onload: ({ id }) => {
+        console.log("About page 🧱");
+        console.log(`id: ${id} 🔥`);
+        
+        ABOUT.state["id"] = id;
+    },
+
+
+    template: `
+        <nav class="nav">
+            <a href="/" data-link>Home</a>
+            <a href="/about/${Math.floor(Math.random() * 10)}" data-link>About</a>
+        </nav>
+        <cjs-todo id="{{ state.id }}"></cjs-todo>
+    `
+}
+
+```
+
+All data can be stored in the state object and be accessed later for usage.
+
+**Registring a route**
 
 To register a route just add a routing object to the route variable.
 
